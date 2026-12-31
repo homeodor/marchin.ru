@@ -1,0 +1,42 @@
+---
+import Header from "../components/header.astro";
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <Header />
+    <title>Страница не найдена — Марчин Кошка</title>
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <main>
+      <h1>Страница не найдена</h1>
+      <p>Проверьте адрес или вернитесь на главную.</p>
+      <a href="/">На главную</a>
+    </main>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+  }
+
+  main {
+    box-sizing: border-box;
+    display: grid;
+    min-height: 100vh;
+    align-content: center;
+    justify-items: start;
+    gap: 1rem;
+    max-width: 40rem;
+    margin-inline: auto;
+    padding: 2rem;
+  }
+
+  h1,
+  p {
+    margin: 0;
+  }
+</style>
